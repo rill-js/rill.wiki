@@ -12,6 +12,7 @@ Known middleware for Rill, you may want to search npm with "rill" to find more.
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/static](//github.com/rill-js/static)
 
 ### Security
 
@@ -22,6 +23,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/body](//github.com/rill-js/body)
 
 ### Parameter Validation
 
@@ -67,11 +69,13 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[jkroso/rill-render-errors](//github.com/jkroso/rill-render-errors)
 
 ### Logging
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/logger](//github.com/rill-js/logger)
 
 ### Metrics
 
