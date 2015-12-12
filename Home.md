@@ -12,7 +12,13 @@ Known middleware for Rill, you may want to search npm with "rill" to find more.
 
 Name and description | Downloads 
 -------------------- | ----------
-[rill-js/static](//github.com/rill-js/static) |
+[rill-js/static](//github.com/rill-js/static) | [![npm](https://img.shields.io/npm/dm/@rill/static.svg)](https://www.npmjs.com/package/@rill/static)
+[rill-js/redirect](//github.com/rill-js/redirect) | [![npm](https://img.shields.io/npm/dm/@rill/redirect.svg)](https://www.npmjs.com/package/@rill/redirect)
+[rill-js/set](//github.com/rill-js/set) | [![npm](https://img.shields.io/npm/dm/@rill/set.svg)](https://www.npmjs.com/package/@rill/set)
+[rill-js/flash](//github.com/rill-js/flash) | [![npm](https://img.shields.io/npm/dm/@rill/flash.svg)](https://www.npmjs.com/package/@rill/flash)
+[rill-js/parallel](//github.com/rill-js/parallel) | [![npm](https://img.shields.io/npm/dm/@rill/parallel.svg)](https://www.npmjs.com/package/@rill/parallel)
+[rill-js/rewrite](//github.com/rill-js/rewrite) | [![npm](https://img.shields.io/npm/dm/@rill/rewrite.svg)](https://www.npmjs.com/package/@rill/rewrite)
+[rill-js/progress](//github.com/rill-js/progress) | [![npm](https://img.shields.io/npm/dm/@rill/progress.svg)](https://www.npmjs.com/package/@rill/progress)
 
 ### Security
 
@@ -23,7 +29,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
-[rill-js/body](//github.com/rill-js/body) |
+[rill-js/body](//github.com/rill-js/body) | [![npm](https://img.shields.io/npm/dm/@rill/body.svg)](https://www.npmjs.com/package/@rill/body)
 
 ### Parameter Validation
 
@@ -39,6 +45,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/compress](//github.com/rill-js/compress) | [![npm](https://img.shields.io/npm/dm/@rill/compress.svg)](https://www.npmjs.com/package/@rill/compress)
 
 ### Caching
 
@@ -49,16 +56,19 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/auth](//github.com/rill-js/auth) | [![npm](https://img.shields.io/npm/dm/@rill/auth.svg)](https://www.npmjs.com/package/@rill/auth)
 
 ### Sessions
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/session](//github.com/rill-js/session) | [![npm](https://img.shields.io/npm/dm/@rill/session.svg)](https://www.npmjs.com/package/@rill/session)
 
 ### Templating
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/react](//github.com/rill-js/react) | [![npm](https://img.shields.io/npm/dm/@rill/react.svg)](https://www.npmjs.com/package/@rill/react)
 
 ### Services
 
@@ -69,18 +79,19 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
-[jkroso/rill-render-errors](//github.com/jkroso/rill-render-errors) |
+[jkroso/rill-render-errors](//github.com/jkroso/rill-render-errors) | [![npm](https://img.shields.io/npm/dm/rill-render-errors.svg)](https://www.npmjs.com/package/rill-render-errors)
 
 ### Logging
 
 Name and description | Downloads 
 -------------------- | ----------
-[rill-js/logger](//github.com/rill-js/logger) |
+[rill-js/logger](//github.com/rill-js/logger) | [![npm](https://img.shields.io/npm/dm/@rill/logger.svg)](https://www.npmjs.com/package/@rill/logger)
 
 ### Metrics
 
 Name and description | Downloads 
 -------------------- | ----------
+
 ### Analytics
 
 Name and description | Downloads 
