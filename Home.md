@@ -69,6 +69,7 @@ Name and description | Downloads
 Name and description | Downloads 
 -------------------- | ----------
 [rill-js/react](//github.com/rill-js/react) | [![npm](https://img.shields.io/npm/dm/@rill/react.svg)](https://www.npmjs.com/package/@rill/react)
+[DylanPiercey/rill-tusk](//github.com/DylanPiercey/rill-tusk) | [![npm](https://img.shields.io/npm/dm/rill-tusk.svg)](https://www.npmjs.com/package/rill-tusk)
 
 ### Services
 
