@@ -92,6 +92,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/stats](//github.com/rill-js/stats) | [![npm](https://img.shields.io/npm/dm/@rill/stats.svg)](https://www.npmjs.com/package/@rill/stats)
 
 ### Analytics
 
