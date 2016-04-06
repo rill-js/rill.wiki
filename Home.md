@@ -19,6 +19,7 @@ Name and description | Downloads
 [rill-js/parallel](//github.com/rill-js/parallel) | [![npm](https://img.shields.io/npm/dm/@rill/parallel.svg)](https://www.npmjs.com/package/@rill/parallel)
 [rill-js/rewrite](//github.com/rill-js/rewrite) | [![npm](https://img.shields.io/npm/dm/@rill/rewrite.svg)](https://www.npmjs.com/package/@rill/rewrite)
 [rill-js/progress](//github.com/rill-js/progress) | [![npm](https://img.shields.io/npm/dm/@rill/progress.svg)](https://www.npmjs.com/package/@rill/progress)
+[rill-js/delegate](//github.com/rill-js/delegate) | [![npm](https://img.shields.io/npm/dm/@rill/delegate.svg)](https://www.npmjs.com/package/@rill/delegate)
 
 ### Security
 
@@ -51,6 +52,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/session](//github.com/rill-js/session) | [![npm](https://img.shields.io/npm/dm/@rill/session.svg)](https://www.npmjs.com/package/@rill/session)
 
 ### Authentication
 
@@ -69,6 +71,7 @@ Name and description | Downloads
 Name and description | Downloads 
 -------------------- | ----------
 [rill-js/react](//github.com/rill-js/react) | [![npm](https://img.shields.io/npm/dm/@rill/react.svg)](https://www.npmjs.com/package/@rill/react)
+[rill-js/html](//github.com/rill-js/html) | [![npm](https://img.shields.io/npm/dm/@rill/html.svg)](https://www.npmjs.com/package/@rill/html)
 [DylanPiercey/rill-tusk](//github.com/DylanPiercey/rill-tusk) | [![npm](https://img.shields.io/npm/dm/rill-tusk.svg)](https://www.npmjs.com/package/rill-tusk)
 
 ### Services
