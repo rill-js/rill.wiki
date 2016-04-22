@@ -90,6 +90,7 @@ Name and description | Downloads
 Name and description | Downloads 
 -------------------- | ----------
 [rill-js/logger](//github.com/rill-js/logger) | [![npm](https://img.shields.io/npm/dm/@rill/logger.svg)](https://www.npmjs.com/package/@rill/logger)
+[davidmarkclements/rill-pino-logger](//github.com/davidmarkclements/rill-pino-logger) | [![npm](https://img.shields.io/npm/dm/rill-pino-logger.svg)](https://www.npmjs.com/package/rill-pino-logger)
 
 ### Metrics
 
