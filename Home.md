@@ -20,6 +20,7 @@ Name and description | Downloads
 [rill-js/rewrite](//github.com/rill-js/rewrite) | [![npm](https://img.shields.io/npm/dm/@rill/rewrite.svg)](https://www.npmjs.com/package/@rill/rewrite)
 [rill-js/progress](//github.com/rill-js/progress) | [![npm](https://img.shields.io/npm/dm/@rill/progress.svg)](https://www.npmjs.com/package/@rill/progress)
 [rill-js/delegate](//github.com/rill-js/delegate) | [![npm](https://img.shields.io/npm/dm/@rill/delegate.svg)](https://www.npmjs.com/package/@rill/delegate)
+[rill-js/mongoose](//github.com/rill-js/mongoose) | [![npm](https://img.shields.io/npm/dm/@rill/mongoose.svg)](https://www.npmjs.com/package/@rill/mongoose)
 
 ### Security
 
