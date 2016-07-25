@@ -21,6 +21,7 @@ Name and description | Downloads
 [rill-js/progress](//github.com/rill-js/progress) | [![npm](https://img.shields.io/npm/dm/@rill/progress.svg)](https://www.npmjs.com/package/@rill/progress)
 [rill-js/delegate](//github.com/rill-js/delegate) | [![npm](https://img.shields.io/npm/dm/@rill/delegate.svg)](https://www.npmjs.com/package/@rill/delegate)
 [rill-js/active](//github.com/rill-js/active) | [![npm](https://img.shields.io/npm/dm/@rill/active.svg)](https://www.npmjs.com/package/@rill/active)
+[rill-js/polyfill](//github.com/rill-js/polyfill) | [![npm](https://img.shields.io/npm/dm/@rill/polyfill.svg)](https://www.npmjs.com/package/@rill/polyfill)
 [rill-js/mongoose](//github.com/rill-js/mongoose) | [![npm](https://img.shields.io/npm/dm/@rill/mongoose.svg)](https://www.npmjs.com/package/@rill/mongoose)
 
 ### Security
@@ -80,6 +81,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/polyfill](//github.com/rill-js/polyfill) | [![npm](https://img.shields.io/npm/dm/@rill/polyfill.svg)](https://www.npmjs.com/package/@rill/polyfill)
 
 ### Error reporting
 
