@@ -22,12 +22,15 @@ Name and description | Downloads
 [rill-js/delegate](//github.com/rill-js/delegate) | [![npm](https://img.shields.io/npm/dm/@rill/delegate.svg)](https://www.npmjs.com/package/@rill/delegate)
 [rill-js/active](//github.com/rill-js/active) | [![npm](https://img.shields.io/npm/dm/@rill/active.svg)](https://www.npmjs.com/package/@rill/active)
 [rill-js/polyfill](//github.com/rill-js/polyfill) | [![npm](https://img.shields.io/npm/dm/@rill/polyfill.svg)](https://www.npmjs.com/package/@rill/polyfill)
+[rill-js/helmet](//github.com/rill-js/helmet) | [![npm](https://img.shields.io/npm/dm/@rill/helmet.svg)](https://www.npmjs.com/package/@rill/helmet)
 [rill-js/mongoose](//github.com/rill-js/mongoose) | [![npm](https://img.shields.io/npm/dm/@rill/mongoose.svg)](https://www.npmjs.com/package/@rill/mongoose)
+
 
 ### Security
 
 Name and description | Downloads 
 -------------------- | ----------
+[rill-js/helmet](//github.com/rill-js/helmet) | [![npm](https://img.shields.io/npm/dm/@rill/helmet.svg)](https://www.npmjs.com/package/@rill/helmet)
 
 ### Body Parsing
 
