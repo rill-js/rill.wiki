@@ -23,6 +23,8 @@ Name and description | Downloads
 [rill-js/active](//github.com/rill-js/active) | [![npm](https://img.shields.io/npm/dm/@rill/active.svg)](https://www.npmjs.com/package/@rill/active)
 [rill-js/polyfill](//github.com/rill-js/polyfill) | [![npm](https://img.shields.io/npm/dm/@rill/polyfill.svg)](https://www.npmjs.com/package/@rill/polyfill)
 [rill-js/helmet](//github.com/rill-js/helmet) | [![npm](https://img.shields.io/npm/dm/@rill/helmet.svg)](https://www.npmjs.com/package/@rill/helmet)
+[rill-js/fresh](//github.com/rill-js/fresh) | [![npm](https://img.shields.io/npm/dm/@rill/fresh.svg)](https://www.npmjs.com/package/@rill/fresh)
+[rill-js/etag](//github.com/rill-js/etag) | [![npm](https://img.shields.io/npm/dm/@rill/etag.svg)](https://www.npmjs.com/package/@rill/etag)
 [rill-js/mongoose](//github.com/rill-js/mongoose) | [![npm](https://img.shields.io/npm/dm/@rill/mongoose.svg)](https://www.npmjs.com/package/@rill/mongoose)
 
 
@@ -59,6 +61,8 @@ Name and description | Downloads
 Name and description | Downloads 
 -------------------- | ----------
 [rill-js/session](//github.com/rill-js/session) | [![npm](https://img.shields.io/npm/dm/@rill/session.svg)](https://www.npmjs.com/package/@rill/session)
+[rill-js/fresh](//github.com/rill-js/fresh) | [![npm](https://img.shields.io/npm/dm/@rill/fresh.svg)](https://www.npmjs.com/package/@rill/fresh)
+[rill-js/etag](//github.com/rill-js/etag) | [![npm](https://img.shields.io/npm/dm/@rill/etag.svg)](https://www.npmjs.com/package/@rill/etag)
 
 ### Authentication
 
