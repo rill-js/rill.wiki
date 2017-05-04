@@ -1,11 +1,3 @@
-## Frameworks
-
-Frameworks, boilerplates and other starter kits using Rill.
-
-Name and description | Downloads 
--------------------- | --------------
-
-
 ## Middleware
 
 Known middleware for Rill, you may want to search npm with "rill" to find more.
