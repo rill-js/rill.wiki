@@ -122,7 +122,3 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
-
-## Applications
-
-Application list using Rill.
