@@ -76,7 +76,6 @@ Name and description | Downloads
 -------------------- | ----------
 [rill-js/react](//github.com/rill-js/react) | [![npm](https://img.shields.io/npm/dm/@rill/react.svg)](https://www.npmjs.com/package/@rill/react)
 [rill-js/html](//github.com/rill-js/html) | [![npm](https://img.shields.io/npm/dm/@rill/html.svg)](https://www.npmjs.com/package/@rill/html)
-[DylanPiercey/rill-tusk](//github.com/DylanPiercey/rill-tusk) | [![npm](https://img.shields.io/npm/dm/rill-tusk.svg)](https://www.npmjs.com/package/rill-tusk)
 
 ### Services
 
