@@ -27,6 +27,7 @@ Name and description | Downloads
 [rill-js/etag](//github.com/rill-js/etag) | [![npm](https://img.shields.io/npm/dm/@rill/etag.svg)](https://www.npmjs.com/package/@rill/etag)
 [rill-js/response-time](//github.com/rill-js/response-time) | [![npm](https://img.shields.io/npm/dm/@rill/response-time.svg)](https://www.npmjs.com/package/@rill/response-time)
 [rill-js/mongoose](//github.com/rill-js/mongoose) | [![npm](https://img.shields.io/npm/dm/@rill/mongoose.svg)](https://www.npmjs.com/package/@rill/mongoose)
+[rill-js/expose](//github.com/rill-js/expose) | [![npm](https://img.shields.io/npm/dm/@rill/expose)](https://www.npmjs.com/package/@rill/expose)
 
 
 ### Security
@@ -104,6 +105,7 @@ Name and description | Downloads
 [rill-js/logger](//github.com/rill-js/logger) | [![npm](https://img.shields.io/npm/dm/@rill/logger.svg)](https://www.npmjs.com/package/@rill/logger)
 [davidmarkclements/rill-pino-logger](//github.com/davidmarkclements/rill-pino-logger) | [![npm](https://img.shields.io/npm/dm/rill-pino-logger.svg)](https://www.npmjs.com/package/rill-pino-logger)
 [rill-js/response-time](//github.com/rill-js/response-time) | [![npm](https://img.shields.io/npm/dm/@rill/response-time.svg)](https://www.npmjs.com/package/@rill/response-time)
+[rill-js/expose](//github.com/rill-js/expose) | [![npm](https://img.shields.io/npm/dm/@rill/expose)](https://www.npmjs.com/package/@rill/expose)
 
 ### Metrics
 
