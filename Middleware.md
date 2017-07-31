@@ -1,5 +1,3 @@
-## Middleware
-
 Known middleware for Rill, you may want to search npm with "rill" to find more.
 
 ### Security
