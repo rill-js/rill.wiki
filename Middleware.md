@@ -86,6 +86,7 @@ Name and description | Downloads
 Name and description | Downloads 
 -------------------- | ----------
 [rill-js/fetcher](//github.com/rill-js/fetcher) | [![npm](https://img.shields.io/npm/dm/@rill/fetcher.svg)](https://www.npmjs.com/package/@rill/fetcher)
+[rill-js/rate-limit](//github.com/rill-js/rate-limit) | [![npm](https://img.shields.io/npm/dm/@rill/rate-limit.svg)](https://www.npmjs.com/package/@rill/rate-limit)
 [rill-js/batch](//github.com/rill-js/batch) | [![npm](https://img.shields.io/npm/dm/@rill/batch.svg)](https://www.npmjs.com/package/@rill/batch)
 [rill-js/mongoose](//github.com/rill-js/mongoose) | [![npm](https://img.shields.io/npm/dm/@rill/mongoose.svg)](https://www.npmjs.com/package/@rill/mongoose)
 
