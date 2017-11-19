@@ -31,7 +31,7 @@ However I personally recommend Rill for a few reasons:
 
 1. Single API. No need to learn multiple routers to get something done.
 2. Framework agnostic. Your routes aren't tied up in some `<RouteProviderAbstraction>` specific to a framework and it's easy(er) to switch out your view library entirely.
-3. Server side actions. Rill handles both GET and POST requests isomorphically. This means you can have a much faster time to interactive since a user submitting a form will hit your server if the JS is still loading, has failed, or is otherwise not running on the page.
+3. Server side actions. Rill handles both GET and POST requests isomorphically. This means you can have a much faster time to interactive since a user submitting a form will hit your server if the JS is still loading, has failed, or is otherwise not running on the page. This is great for supporting older browsers as the bulk of your functionality can be progressively enhanced.
 
 # How can I get support?
 
