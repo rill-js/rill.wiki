@@ -27,7 +27,7 @@ I ultimately decided that this was the wrong direction for a few reasons.
 # Fine, but why shouldn't I just use React-Router & Express or similar combo?
 
 Ultimately the choice is yours and thankfully there are many options out there!
-However I personally recommend Rill for few reasons:
+However I personally recommend Rill for a few reasons:
 
 1. Single API. No need to learn multiple routers to get something done.
 2. Framework agnostic. Your routes aren't tied up in some `<RouteProviderAbstraction>` specific to a framework and it's easy(er) to switch out your view library entirely.
