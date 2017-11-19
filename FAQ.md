@@ -24,6 +24,15 @@ I ultimately decided that this was the wrong direction for a few reasons.
     * When Rill was created there was only talk of switching Koa to use promises.
     * Although Rill and koa2 share a similar API now, Rill has actually had a promise based API since early 2015.
 
+# Fine, but why shouldn't I just use React-Router & Express or similar combo?
+
+Ultimately the choice is yours and thankfully there are many options out there!
+However I personally recommend Rill for few reasons:
+
+1. Single API. No need to learn multiple routers to get something done.
+2. Framework agnostic. Your routes aren't tied up in some `<RouteProviderAbstraction>` specific to a framework and it's easy(er) to switch out your view library entirely.
+3. Server side actions. Rill handles both GET and POST requests isomorphically. This means you can have a much faster time to interactive since a user submitting a form will hit your server if the JS is still loading, has failed, or is otherwise not running on the page.
+
 # How can I get support?
 
 The best way to get help with Rill is to ask in the [gitter](https://gitter.im/rill-js/rill) or raise an [issue](https://github.com/rill-js/rill/issues) on GitHub.
