@@ -1,1 +1,1 @@
-Welcome to the rill wiki!
+Welcome to the Rill wiki!
